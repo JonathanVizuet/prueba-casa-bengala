@@ -93,4 +93,4 @@ Documentación interactiva: http://localhost:8000/docs
 
 ---
 
-Documentación completa de arquitectura: [Notion]({NOTION_URL})
+Documentación completa de arquitectura: [Notion]({https://www.notion.so/Challenge-Web-Developer-Casa-Bengala-33d83ffea94880138cbad248293ac2b0?source=copy_link})
