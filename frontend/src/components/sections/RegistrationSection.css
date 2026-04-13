@@ -1,0 +1,111 @@
+.registration {
+    padding: var(--spacing-5xl) 0;
+    background-color: var(--color-bg-secondary);
+    position: relative;
+    overflow: hidden;
+  }
+  
+  .registration::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      var(--color-primary),
+      transparent
+    );
+  }
+  
+  .registration__glow {
+    position: absolute;
+    width: 800px;
+    height: 800px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(99, 102, 241, 0.08) 0%, transparent 70%);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+  }
+  
+  .registration__container {
+    position: relative;
+    z-index: 1;
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 0 var(--spacing-xl);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-3xl);
+  }
+  
+  /* Header */
+  .registration__title {
+    font-size: clamp(2rem, 4vw, var(--font-size-4xl));
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text);
+    letter-spacing: -0.02em;
+    line-height: var(--line-height-tight);
+    margin-bottom: var(--spacing-md);
+  }
+  
+  .registration__subtitle {
+    font-size: var(--font-size-lg);
+    color: var(--color-text-secondary);
+    line-height: var(--line-height-relaxed);
+  }
+  
+  .registration__header {
+    text-align: center;
+  }
+  
+  /* Form card */
+  .registration__form-card {
+    width: 100%;
+    background-color: var(--color-bg-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-2xl);
+    padding: var(--spacing-2xl);
+    animation: scaleIn 0.4s ease forwards;
+  }
+  
+  .registration__form-wrapper {
+    width: 100%;
+  }
+  
+  .registration__form-wrapper--expired {
+    animation: fadeOut 0.6s ease forwards;
+  }
+  
+  /* Closed state */
+  .registration__closed {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-md);
+    padding: var(--spacing-2xl);
+    background-color: var(--color-bg-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-2xl);
+    text-align: center;
+  }
+  
+  .registration__closed-icon {
+    font-size: var(--font-size-4xl);
+  }
+  
+  .registration__closed-text {
+    font-size: var(--font-size-lg);
+    color: var(--color-text-secondary);
+  }
+  
+  .registration__countdown {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }

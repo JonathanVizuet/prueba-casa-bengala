@@ -1,0 +1,105 @@
+.registration-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+    width: 100%;
+  }
+  
+  .registration-form__fields {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+  }
+  
+  .registration-form__server-error {
+    font-size: var(--font-size-sm);
+    color: var(--color-error);
+    background-color: rgba(239, 68, 68, 0.08);
+    border: 1px solid rgba(239, 68, 68, 0.2);
+    border-radius: var(--radius-md);
+    padding: var(--spacing-md) var(--spacing-lg);
+    font-weight: var(--font-weight-medium);
+  }
+  
+  .registration-form__submit {
+    width: 100%;
+    padding: var(--spacing-md) var(--spacing-xl);
+    background-color: var(--color-primary);
+    color: var(--color-text);
+    font-size: var(--font-size-base);
+    font-weight: var(--font-weight-semibold);
+    border: none;
+    border-radius: var(--radius-full);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-sm);
+    transition: background-color var(--transition-fast),
+                box-shadow var(--transition-fast),
+                transform var(--transition-fast);
+    font-family: var(--font-sans);
+  }
+  
+  .registration-form__submit:hover:not(:disabled) {
+    background-color: var(--color-primary-light);
+    box-shadow: var(--shadow-primary);
+    transform: translateY(-1px);
+  }
+  
+  .registration-form__submit:disabled {
+    cursor: not-allowed;
+    opacity: 0.7;
+  }
+  
+  .registration-form__submit--loading {
+    background-color: var(--color-primary-dark);
+  }
+  
+  .registration-form__spinner {
+    width: 16px;
+    height: 16px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-top-color: white;
+    border-radius: 50%;
+    animation: spin 0.7s linear infinite;
+  }
+  
+  @keyframes spin {
+    to { transform: rotate(360deg); }
+  }
+  
+  /* Success state */
+  .registration-form--success {
+    align-items: center;
+    text-align: center;
+    padding: var(--spacing-2xl) 0;
+    animation: fadeSlideUp 0.5s ease forwards;
+  }
+  
+  .registration-form__success-icon {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background-color: rgba(16, 185, 129, 0.15);
+    border: 2px solid var(--color-success);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: var(--font-size-2xl);
+    color: var(--color-success);
+    margin-bottom: var(--spacing-md);
+  }
+  
+  .registration-form__success-title {
+    font-size: var(--font-size-2xl);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text);
+    margin-bottom: var(--spacing-sm);
+  }
+  
+  .registration-form__success-message {
+    font-size: var(--font-size-base);
+    color: var(--color-text-secondary);
+    line-height: var(--line-height-relaxed);
+  }

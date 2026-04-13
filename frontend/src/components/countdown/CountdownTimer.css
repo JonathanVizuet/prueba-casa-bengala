@@ -1,0 +1,88 @@
+.countdown {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-md);
+  }
+  
+  .countdown__label {
+    font-size: var(--font-size-sm);
+    font-weight: var(--font-weight-medium);
+    color: var(--color-text-secondary);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+  }
+  
+  .countdown__timer {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+  }
+  
+  .countdown__unit {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-xs);
+    background-color: var(--color-bg-card);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-lg) var(--spacing-xl);
+    min-width: 88px;
+  }
+  
+  .countdown__number {
+    font-size: var(--font-size-4xl);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text);
+    font-variant-numeric: tabular-nums;
+    line-height: 1;
+    font-family: var(--font-mono);
+  }
+  
+  .countdown__number--seconds {
+    color: var(--color-primary-light);
+    animation: tickBounce 1s ease infinite;
+  }
+  
+  .countdown__unit-label {
+    font-size: var(--font-size-xs);
+    color: var(--color-text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-weight: var(--font-weight-medium);
+  }
+  
+  .countdown__separator {
+    font-size: var(--font-size-4xl);
+    font-weight: var(--font-weight-bold);
+    color: var(--color-text-muted);
+    line-height: 1;
+    margin-bottom: var(--spacing-lg);
+  }
+  
+  /* Expired state */
+  .countdown--expired {
+    background-color: rgba(239, 68, 68, 0.08);
+    border: 1px solid rgba(239, 68, 68, 0.2);
+    border-radius: var(--radius-xl);
+    padding: var(--spacing-xl) var(--spacing-2xl);
+  }
+  
+  .countdown__expiration-message {
+    font-size: var(--font-size-lg);
+    font-weight: var(--font-weight-medium);
+    color: var(--color-error);
+    text-align: center;
+  }
+  
+  @media (max-width: 480px) {
+    .countdown__unit {
+      min-width: 72px;
+      padding: var(--spacing-md) var(--spacing-lg);
+    }
+  
+    .countdown__number {
+      font-size: var(--font-size-3xl);
+    }
+  }
