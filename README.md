@@ -4,6 +4,8 @@ Landing page interactiva para el evento digital "IA para la Alta Productividad e
 
 **Documentación completa:** [Notion] https://www.notion.so/Challenge-Web-Developer-Casa-Bengala-33d83ffea94880138cbad248293ac2b0?source=copy_link
 
+**Repositorio:** https://github.com/JonathanVizuet/prueba-casa-bengala.git
+
 ---
 
 ## Tech Stack
@@ -44,6 +46,8 @@ python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
 cp .env.example .env
+# Crear la DB con MySQL, el ORM solo construirá la tabla:
+mysql -u root -e "CREATE DATABASE ai_dev_summit;"
 alembic upgrade head
 uvicorn app.main:app --reload
 ```
