@@ -2,7 +2,7 @@
 
 Landing page interactiva para el evento digital "IA para la Alta Productividad en Software", desarrollada como prueba técnica para Casa Bengala.
 
-**Documentación completa:** [Notion]({https://www.notion.so/Challenge-Web-Developer-Casa-Bengala-33d83ffea94880138cbad248293ac2b0?source=copy_link})
+**Documentación completa:** [Notion] https://www.notion.so/Challenge-Web-Developer-Casa-Bengala-33d83ffea94880138cbad248293ac2b0?source=copy_link
 
 ---
 
@@ -93,4 +93,4 @@ Documentación interactiva: http://localhost:8000/docs
 
 ---
 
-Documentación completa de arquitectura: [Notion]({https://www.notion.so/Challenge-Web-Developer-Casa-Bengala-33d83ffea94880138cbad248293ac2b0?source=copy_link})
+Documentación completa de arquitectura: [Notion] https://www.notion.so/Challenge-Web-Developer-Casa-Bengala-33d83ffea94880138cbad248293ac2b0?source=copy_link
